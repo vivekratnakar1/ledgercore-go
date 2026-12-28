@@ -1,0 +1,6 @@
+/ledgercore
+/ledgercore-go
+*.test
+coverage.out
+.DS_Store
+.env
